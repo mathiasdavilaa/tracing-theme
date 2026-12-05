@@ -1,0 +1,20 @@
+# {{ meta.name }} v{{ meta.version }} — generated, do not edit.
+# Install: add `source-file ~/.config/tmux/tracing.conf` to tmux.conf
+
+set -g status-style "bg={{ base }},fg={{ subtext0 }}"
+set -g status-left "#[bg={{ accent }},fg={{ base }},bold] #S #[default] "
+set -g status-right "#[fg={{ overlay2 }}]%H:%M #[fg={{ accent }}]#h "
+set -g window-status-format "#[fg={{ overlay2 }}] #I #W "
+set -g window-status-current-format "#[fg={{ text }},bold] #I #W "
+set -g window-status-activity-style "fg={{ amber }}"
+set -g window-status-bell-style "fg={{ red }}"
+set -g pane-border-style "fg={{ surface1 }}"
+set -g pane-active-border-style "fg={{ accent }}"
+set -g message-style "bg={{ mantle }},fg={{ text }}"
+set -g message-command-style "bg={{ mantle }},fg={{ accent }}"
+set -g mode-style "bg={{ selection }},fg={{ text }}"
+set -g display-panes-colour "{{ overlay0 }}"
+set -g display-panes-active-colour "{{ accent }}"
+set -g clock-mode-colour "{{ accent }}"
+set -g copy-mode-match-style "bg={{ surface1 }},fg={{ text }}"
+set -g copy-mode-current-match-style "bg={{ accent }},fg={{ base }}"

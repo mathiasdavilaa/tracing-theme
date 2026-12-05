@@ -1,0 +1,64 @@
+# {{ meta.name }} v{{ meta.version }} — generated, do not edit.
+# Install: add `import = ["~/.config/alacritty/tracing.toml"]` under [general]
+
+# OLED: transparency lets the wallpaper light up pixels behind the text.
+[window]
+opacity = 1.0
+
+[colors.primary]
+background = "{{ base }}"
+foreground = "{{ text }}"
+dim_foreground = "{{ subtext0 }}"
+bright_foreground = "{{ text }}"
+
+[colors.cursor]
+text = "{{ base }}"
+cursor = "{{ accent }}"
+
+[colors.vi_mode_cursor]
+text = "{{ base }}"
+cursor = "{{ accent_bright }}"
+
+[colors.selection]
+text = "{{ text }}"
+background = "{{ selection }}"
+
+[colors.search.matches]
+foreground = "{{ base }}"
+background = "{{ overlay2 }}"
+
+[colors.search.focused_match]
+foreground = "{{ base }}"
+background = "{{ accent }}"
+
+[colors.hints.start]
+foreground = "{{ base }}"
+background = "{{ amber }}"
+
+[colors.hints.end]
+foreground = "{{ base }}"
+background = "{{ overlay2 }}"
+
+[colors.footer_bar]
+foreground = "{{ text }}"
+background = "{{ surface1 }}"
+
+[colors.normal]
+black = "{{ ansi.black }}"
+red = "{{ ansi.red }}"
+green = "{{ ansi.green }}"
+yellow = "{{ ansi.yellow }}"
+blue = "{{ ansi.blue }}"
+magenta = "{{ ansi.magenta }}"
+cyan = "{{ ansi.cyan }}"
+white = "{{ ansi.white }}"
+
+[colors.bright]
+black = "{{ ansi.bright_black }}"
+red = "{{ ansi.bright_red }}"
+green = "{{ ansi.bright_green }}"
+yellow = "{{ ansi.bright_yellow }}"
+blue = "{{ ansi.bright_blue }}"
+magenta = "{{ ansi.bright_magenta }}"
+cyan = "{{ ansi.bright_cyan }}"
+white = "{{ ansi.bright_white }}"

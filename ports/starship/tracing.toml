@@ -1,0 +1,35 @@
+# Tracing v0.1.0 — generated, do not edit.
+# Install: paste this table into ~/.config/starship.toml and set, at the top:
+#   palette = "tracing"
+# Then use the names in any style, e.g. `style = "bold blue"`.
+# Note: `black`/`white` here are the Tracing ANSI shades, not pure black/white.
+
+[palettes.tracing]
+base = "#000000"
+mantle = "#0e0e0e"
+surface0 = "#171717"
+surface1 = "#222222"
+surface2 = "#2e2e2e"
+overlay0 = "#4d4d4d"
+overlay1 = "#696969"
+overlay2 = "#868686"
+subtext0 = "#ababab"
+subtext1 = "#cacaca"
+text = "#e8e8e8"
+black = "#222222"
+white = "#cacaca"
+red = "#e8acaa"
+orange = "#e3b295"
+amber = "#d8b88b"
+yellow = "#c8bf8b"
+lime = "#b2c695"
+green = "#a0cba5"
+teal = "#8ccdbe"
+cyan = "#86cbd3"
+sky = "#90c6e3"
+blue = "#a2c0eb"
+indigo = "#b4b9eb"
+violet = "#c6b4e4"
+purple = "#c6b4e4"
+magenta = "#d7aed5"
+pink = "#e3acc0"

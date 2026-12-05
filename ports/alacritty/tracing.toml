@@ -1,0 +1,64 @@
+# Tracing v0.1.0 — generated, do not edit.
+# Install: add `import = ["~/.config/alacritty/tracing.toml"]` under [general]
+
+# OLED: transparency lets the wallpaper light up pixels behind the text.
+[window]
+opacity = 1.0
+
+[colors.primary]
+background = "#000000"
+foreground = "#e8e8e8"
+dim_foreground = "#ababab"
+bright_foreground = "#e8e8e8"
+
+[colors.cursor]
+text = "#000000"
+cursor = "#e8e8e8"
+
+[colors.vi_mode_cursor]
+text = "#000000"
+cursor = "#cacaca"
+
+[colors.selection]
+text = "#e8e8e8"
+background = "#2e2e2e"
+
+[colors.search.matches]
+foreground = "#000000"
+background = "#868686"
+
+[colors.search.focused_match]
+foreground = "#000000"
+background = "#e8e8e8"
+
+[colors.hints.start]
+foreground = "#000000"
+background = "#d8b88b"
+
+[colors.hints.end]
+foreground = "#000000"
+background = "#868686"
+
+[colors.footer_bar]
+foreground = "#e8e8e8"
+background = "#222222"
+
+[colors.normal]
+black = "#222222"
+red = "#e8acaa"
+green = "#a0cba5"
+yellow = "#c8bf8b"
+blue = "#a2c0eb"
+magenta = "#c6b4e4"
+cyan = "#86cbd3"
+white = "#cacaca"
+
+[colors.bright]
+black = "#696969"
+red = "#f4cdca"
+green = "#c4e0c7"
+yellow = "#ded9b7"
+blue = "#c6d9f6"
+magenta = "#ddd1f1"
+cyan = "#b6e1e6"
+white = "#e8e8e8"

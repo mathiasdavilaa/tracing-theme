@@ -1,0 +1,36 @@
+# {{ meta.name }} v{{ meta.version }} — generated, do not edit.
+# Install: copy to ~/.config/fish/themes/Tracing.theme and run
+#   fish_config theme save Tracing
+
+fish_color_normal {{ text | nohash }}
+fish_color_command {{ role.function | nohash }}
+fish_color_keyword {{ role.keyword | nohash }}
+fish_color_quote {{ role.string | nohash }}
+fish_color_redirection {{ role.operator | nohash }}
+fish_color_end {{ role.operator | nohash }}
+fish_color_error {{ role.error | nohash }}
+fish_color_param {{ subtext1 | nohash }}
+fish_color_option {{ role.parameter | nohash }}
+fish_color_comment {{ role.comment | nohash }} --italics
+fish_color_operator {{ role.escape | nohash }}
+fish_color_escape {{ role.escape | nohash }}
+fish_color_autosuggestion {{ overlay1 | nohash }}
+fish_color_valid_path --underline
+fish_color_selection --background={{ selection | nohash }}
+fish_color_search_match --background={{ selection | nohash }}
+fish_color_history_current --bold
+fish_color_cancel {{ role.error | nohash }}
+fish_color_cwd {{ role.namespace | nohash }}
+fish_color_cwd_root {{ role.error | nohash }}
+fish_color_user {{ role.string | nohash }}
+fish_color_host {{ role.function | nohash }}
+fish_color_host_remote {{ role.warning | nohash }}
+fish_color_status {{ role.error | nohash }}
+fish_pager_color_progress {{ overlay2 | nohash }}
+fish_pager_color_prefix {{ text | nohash }} --bold --underline
+fish_pager_color_completion {{ subtext0 | nohash }}
+fish_pager_color_description {{ overlay2 | nohash }}
+fish_pager_color_selected_background --background={{ surface1 | nohash }}
+fish_pager_color_selected_prefix {{ text | nohash }} --bold --underline
+fish_pager_color_selected_completion {{ text | nohash }}
+fish_pager_color_selected_description {{ subtext0 | nohash }}

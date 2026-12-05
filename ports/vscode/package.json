@@ -1,0 +1,15 @@
+{
+  "name": "tracing",
+  "displayName": "Tracing",
+  "description": "An OLED-first dark theme with a monochrome interface and a balanced, fixed palette.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "engines": { "vscode": "^1.70.0" },
+  "categories": ["Themes"],
+  "keywords": ["theme", "dark", "oled", "black", "amoled"],
+  "contributes": {
+    "themes": [
+      { "label": "Tracing", "uiTheme": "vs-dark", "path": "./themes/tracing-color-theme.json" }
+    ]
+  }
+}

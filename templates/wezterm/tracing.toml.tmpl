@@ -1,0 +1,45 @@
+# {{ meta.name }} v{{ meta.version }} — generated, do not edit.
+# Install: copy to ~/.config/wezterm/colors/tracing.toml and set
+#   config.color_scheme = "Tracing"
+
+[metadata]
+name = "Tracing"
+
+[colors]
+foreground = "{{ text }}"
+background = "{{ base }}"
+cursor_bg = "{{ accent }}"
+cursor_fg = "{{ base }}"
+cursor_border = "{{ accent }}"
+selection_fg = "{{ text }}"
+selection_bg = "{{ selection }}"
+scrollbar_thumb = "{{ surface2 }}"
+split = "{{ surface1 }}"
+visual_bell = "{{ surface0 }}"
+compose_cursor = "{{ amber }}"
+ansi = ["{{ ansi.0 }}", "{{ ansi.1 }}", "{{ ansi.2 }}", "{{ ansi.3 }}", "{{ ansi.4 }}", "{{ ansi.5 }}", "{{ ansi.6 }}", "{{ ansi.7 }}"]
+brights = ["{{ ansi.8 }}", "{{ ansi.9 }}", "{{ ansi.10 }}", "{{ ansi.11 }}", "{{ ansi.12 }}", "{{ ansi.13 }}", "{{ ansi.14 }}", "{{ ansi.15 }}"]
+
+[colors.tab_bar]
+background = "{{ base }}"
+inactive_tab_edge = "{{ surface0 }}"
+
+[colors.tab_bar.active_tab]
+bg_color = "{{ accent }}"
+fg_color = "{{ base }}"
+
+[colors.tab_bar.inactive_tab]
+bg_color = "{{ base }}"
+fg_color = "{{ overlay2 }}"
+
+[colors.tab_bar.inactive_tab_hover]
+bg_color = "{{ mantle }}"
+fg_color = "{{ text }}"
+
+[colors.tab_bar.new_tab]
+bg_color = "{{ base }}"
+fg_color = "{{ overlay2 }}"
+
+[colors.tab_bar.new_tab_hover]
+bg_color = "{{ mantle }}"
+fg_color = "{{ text }}"

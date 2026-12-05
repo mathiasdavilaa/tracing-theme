@@ -1,0 +1,137 @@
+# Tracing v0.1.0 — generated, do not edit.
+# Install: copy to ~/.config/helix/themes/tracing.toml and set `theme = "tracing"`
+
+# ---- syntax ----
+"attribute" = "attribute"
+"comment" = { fg = "comment", modifiers = ["italic"] }
+"constant" = "constant"
+"constant.builtin" = "builtin"
+"constant.character.escape" = "escape"
+"constant.numeric" = "number"
+"constructor" = "type"
+"function" = "function"
+"function.builtin" = "builtin"
+"function.macro" = "macro"
+"keyword" = "keyword"
+"keyword.control" = "keyword"
+"keyword.directive" = "macro"
+"keyword.storage" = "keyword"
+"label" = "namespace"
+"namespace" = "namespace"
+"operator" = "operator"
+"punctuation" = "punctuation"
+"punctuation.special" = "operator"
+"special" = "escape"
+"string" = "string"
+"string.regexp" = "escape"
+"string.special" = "escape"
+"tag" = "tag"
+"type" = "type"
+"type.builtin" = "type"
+"type.enum.variant" = "constant"
+"variable" = "text"
+"variable.builtin" = "builtin"
+"variable.other.member" = "property"
+"variable.parameter" = { fg = "parameter", modifiers = ["italic"] }
+
+"markup.heading" = { fg = "accent", modifiers = ["bold"] }
+"markup.list" = "punctuation"
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link.url" = { fg = "link", underline = { style = "line" } }
+"markup.link.text" = "accent"
+"markup.quote" = "subtext0"
+"markup.raw" = "string"
+
+"diff.plus" = "added"
+"diff.minus" = "removed"
+"diff.delta" = "modified"
+
+# ---- interface ----
+"ui.background" = { bg = "base" }
+"ui.text" = "text"
+"ui.text.focus" = { fg = "text", bg = "surface0", modifiers = ["bold"] }
+"ui.text.inactive" = "overlay1"
+"ui.linenr" = "overlay0"
+"ui.linenr.selected" = "accent"
+"ui.cursorline.primary" = { bg = "surface0" }
+"ui.cursor" = { fg = "base", bg = "subtext1" }
+"ui.cursor.primary" = { fg = "base", bg = "accent" }
+"ui.cursor.match" = { fg = "accent", modifiers = ["bold", "underlined"] }
+"ui.selection" = { bg = "surface1" }
+"ui.selection.primary" = { bg = "selection" }
+"ui.statusline" = { fg = "subtext0", bg = "base" }
+"ui.statusline.inactive" = { fg = "overlay1", bg = "base" }
+"ui.statusline.normal" = { fg = "base", bg = "accent", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "base", bg = "green", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "base", bg = "violet", modifiers = ["bold"] }
+"ui.popup" = { fg = "text", bg = "mantle" }
+"ui.window" = "surface1"
+"ui.help" = { fg = "text", bg = "mantle" }
+"ui.menu" = { fg = "subtext0", bg = "mantle" }
+"ui.menu.selected" = { fg = "text", bg = "surface1", modifiers = ["bold"] }
+"ui.menu.scroll" = { fg = "surface2", bg = "mantle" }
+"ui.bufferline" = { fg = "overlay2", bg = "base" }
+"ui.bufferline.active" = { fg = "text", bg = "base", underline = { color = "accent", style = "line" } }
+"ui.virtual.whitespace" = "surface2"
+"ui.virtual.indent-guide" = "surface1"
+"ui.virtual.ruler" = { bg = "surface0" }
+"ui.virtual.inlay-hint" = { fg = "overlay1", modifiers = ["italic"] }
+"ui.virtual.jump-label" = { fg = "amber", modifiers = ["bold"] }
+"ui.gutter" = { bg = "base" }
+"ui.highlight" = { bg = "surface0" }
+
+"warning" = "warning"
+"error" = "error"
+"info" = "info"
+"hint" = "hint"
+"diagnostic.error" = { underline = { color = "error", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "warning", style = "curl" } }
+"diagnostic.info" = { underline = { color = "info", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "hint", style = "curl" } }
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+
+[palette]
+base = "#000000"
+mantle = "#0e0e0e"
+surface0 = "#171717"
+surface1 = "#222222"
+surface2 = "#2e2e2e"
+overlay0 = "#4d4d4d"
+overlay1 = "#696969"
+overlay2 = "#868686"
+subtext0 = "#ababab"
+subtext1 = "#cacaca"
+text = "#e8e8e8"
+accent = "#e8e8e8"
+selection = "#2e2e2e"
+red = "#e8acaa"
+green = "#a0cba5"
+amber = "#d8b88b"
+violet = "#c6b4e4"
+link = "#a2c0eb"
+error = "#e8acaa"
+warning = "#d8b88b"
+info = "#90c6e3"
+hint = "#8ccdbe"
+added = "#a0cba5"
+modified = "#d8b88b"
+removed = "#e8acaa"
+keyword = "#c6b4e4"
+function = "#a2c0eb"
+type = "#c8bf8b"
+string = "#a0cba5"
+number = "#e3b295"
+constant = "#e3b295"
+operator = "#90c6e3"
+property = "#86cbd3"
+parameter = "#e3acc0"
+builtin = "#e8acaa"
+macro = "#d7aed5"
+tag = "#e8acaa"
+attribute = "#d8b88b"
+escape = "#8ccdbe"
+namespace = "#d8b88b"
+comment = "#868686"
+punctuation = "#ababab"

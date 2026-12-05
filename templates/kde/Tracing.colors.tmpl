@@ -1,0 +1,153 @@
+# {{ meta.name }} v{{ meta.version }} — generated, do not edit.
+# Install: copy to ~/.local/share/color-schemes/Tracing.colors, then pick it in
+# System Settings → Colors, or run `plasma-apply-colorscheme Tracing`.
+# Outside Plasma (e.g. niri), Qt/KDE apps such as Dolphin read the scheme
+# from ~/.config/kdeglobals once it is applied.
+
+[ColorEffects:Disabled]
+Color={{ base | csv }}
+ColorAmount=0
+ColorEffect=0
+ContrastAmount=0.65
+ContrastEffect=1
+IntensityAmount=0.1
+IntensityEffect=2
+
+[ColorEffects:Inactive]
+ChangeSelectionColor=false
+Color={{ base | csv }}
+ColorAmount=0
+ColorEffect=0
+ContrastAmount=0
+ContrastEffect=0
+Enable=false
+IntensityAmount=0
+IntensityEffect=0
+
+[Colors:Button]
+BackgroundAlternate={{ surface0 | csv }}
+BackgroundNormal={{ surface1 | csv }}
+DecorationFocus={{ accent | csv }}
+DecorationHover={{ overlay1 | csv }}
+ForegroundActive={{ text | csv }}
+ForegroundInactive={{ overlay2 | csv }}
+ForegroundLink={{ role.link | csv }}
+ForegroundNegative={{ role.error | csv }}
+ForegroundNeutral={{ role.warning | csv }}
+ForegroundNormal={{ text | csv }}
+ForegroundPositive={{ role.success | csv }}
+ForegroundVisited={{ violet | csv }}
+
+[Colors:Complementary]
+BackgroundAlternate={{ mantle | csv }}
+BackgroundNormal={{ base | csv }}
+DecorationFocus={{ accent | csv }}
+DecorationHover={{ overlay1 | csv }}
+ForegroundActive={{ text | csv }}
+ForegroundInactive={{ overlay2 | csv }}
+ForegroundLink={{ role.link | csv }}
+ForegroundNegative={{ role.error | csv }}
+ForegroundNeutral={{ role.warning | csv }}
+ForegroundNormal={{ text | csv }}
+ForegroundPositive={{ role.success | csv }}
+ForegroundVisited={{ violet | csv }}
+
+[Colors:Header]
+BackgroundAlternate={{ base | csv }}
+BackgroundNormal={{ base | csv }}
+DecorationFocus={{ accent | csv }}
+DecorationHover={{ overlay1 | csv }}
+ForegroundActive={{ text | csv }}
+ForegroundInactive={{ overlay2 | csv }}
+ForegroundLink={{ role.link | csv }}
+ForegroundNegative={{ role.error | csv }}
+ForegroundNeutral={{ role.warning | csv }}
+ForegroundNormal={{ subtext1 | csv }}
+ForegroundPositive={{ role.success | csv }}
+ForegroundVisited={{ violet | csv }}
+
+[Colors:Header][Inactive]
+BackgroundAlternate={{ base | csv }}
+BackgroundNormal={{ base | csv }}
+DecorationFocus={{ accent | csv }}
+DecorationHover={{ overlay1 | csv }}
+ForegroundActive={{ text | csv }}
+ForegroundInactive={{ overlay2 | csv }}
+ForegroundLink={{ role.link | csv }}
+ForegroundNegative={{ role.error | csv }}
+ForegroundNeutral={{ role.warning | csv }}
+ForegroundNormal={{ subtext0 | csv }}
+ForegroundPositive={{ role.success | csv }}
+ForegroundVisited={{ violet | csv }}
+
+[Colors:Selection]
+BackgroundAlternate={{ surface2 | csv }}
+BackgroundNormal={{ overlay0 | csv }}
+DecorationFocus={{ accent | csv }}
+DecorationHover={{ overlay1 | csv }}
+ForegroundActive={{ text | csv }}
+ForegroundInactive={{ overlay2 | csv }}
+ForegroundLink={{ role.link | csv }}
+ForegroundNegative={{ role.error | csv }}
+ForegroundNeutral={{ role.warning | csv }}
+ForegroundNormal={{ text | csv }}
+ForegroundPositive={{ role.success | csv }}
+ForegroundVisited={{ violet | csv }}
+
+[Colors:Tooltip]
+BackgroundAlternate={{ surface0 | csv }}
+BackgroundNormal={{ mantle | csv }}
+DecorationFocus={{ accent | csv }}
+DecorationHover={{ overlay1 | csv }}
+ForegroundActive={{ text | csv }}
+ForegroundInactive={{ overlay2 | csv }}
+ForegroundLink={{ role.link | csv }}
+ForegroundNegative={{ role.error | csv }}
+ForegroundNeutral={{ role.warning | csv }}
+ForegroundNormal={{ text | csv }}
+ForegroundPositive={{ role.success | csv }}
+ForegroundVisited={{ violet | csv }}
+
+[Colors:View]
+BackgroundAlternate={{ mantle | csv }}
+BackgroundNormal={{ base | csv }}
+DecorationFocus={{ accent | csv }}
+DecorationHover={{ overlay1 | csv }}
+ForegroundActive={{ text | csv }}
+ForegroundInactive={{ overlay2 | csv }}
+ForegroundLink={{ role.link | csv }}
+ForegroundNegative={{ role.error | csv }}
+ForegroundNeutral={{ role.warning | csv }}
+ForegroundNormal={{ text | csv }}
+ForegroundPositive={{ role.success | csv }}
+ForegroundVisited={{ violet | csv }}
+
+[Colors:Window]
+BackgroundAlternate={{ base | csv }}
+BackgroundNormal={{ base | csv }}
+DecorationFocus={{ accent | csv }}
+DecorationHover={{ overlay1 | csv }}
+ForegroundActive={{ text | csv }}
+ForegroundInactive={{ overlay2 | csv }}
+ForegroundLink={{ role.link | csv }}
+ForegroundNegative={{ role.error | csv }}
+ForegroundNeutral={{ role.warning | csv }}
+ForegroundNormal={{ text | csv }}
+ForegroundPositive={{ role.success | csv }}
+ForegroundVisited={{ violet | csv }}
+
+[General]
+ColorScheme=Tracing
+Name={{ meta.name }}
+shadeSortColumn=false
+
+[KDE]
+contrast=4
+
+[WM]
+activeBackground={{ base | csv }}
+activeBlend={{ base | csv }}
+activeForeground={{ text | csv }}
+inactiveBackground={{ base | csv }}
+inactiveBlend={{ base | csv }}
+inactiveForeground={{ overlay2 | csv }}

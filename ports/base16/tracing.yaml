@@ -1,0 +1,28 @@
+# Tracing v0.1.0 — generated, do not edit.
+# tinted-theming scheme (https://github.com/tinted-theming/home). Use it with
+# any base16 builder or template, e.g. `tinty`.
+#
+# Tracing has no color brighter than `text` (pure white blooms on OLED), so
+# base06 and base07 share it. base0F, usually brown, is pink here: Tracing
+# keeps its hues balanced instead of adding a warm extra.
+system: "base16"
+name: "Tracing"
+author: "Tracing contributors"
+variant: "dark"
+palette:
+  base00: "#000000"
+  base01: "#0e0e0e"
+  base02: "#2e2e2e"
+  base03: "#868686"
+  base04: "#ababab"
+  base05: "#e8e8e8"
+  base06: "#e8e8e8"
+  base07: "#e8e8e8"
+  base08: "#e8acaa"
+  base09: "#e3b295"
+  base0A: "#c8bf8b"
+  base0B: "#a0cba5"
+  base0C: "#86cbd3"
+  base0D: "#a2c0eb"
+  base0E: "#c6b4e4"
+  base0F: "#e3acc0"

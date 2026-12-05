@@ -1,0 +1,23 @@
+{
+  "name": "Tracing",
+  "background": "#000000",
+  "foreground": "#E8E8E8",
+  "cursorColor": "#E8E8E8",
+  "selectionBackground": "#2E2E2E",
+  "black": "#222222",
+  "red": "#E8ACAA",
+  "green": "#A0CBA5",
+  "yellow": "#C8BF8B",
+  "blue": "#A2C0EB",
+  "purple": "#C6B4E4",
+  "cyan": "#86CBD3",
+  "white": "#CACACA",
+  "brightBlack": "#696969",
+  "brightRed": "#F4CDCA",
+  "brightGreen": "#C4E0C7",
+  "brightYellow": "#DED9B7",
+  "brightBlue": "#C6D9F6",
+  "brightPurple": "#DDD1F1",
+  "brightCyan": "#B6E1E6",
+  "brightWhite": "#E8E8E8"
+}

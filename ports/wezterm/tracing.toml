@@ -1,0 +1,45 @@
+# Tracing v0.1.0 — generated, do not edit.
+# Install: copy to ~/.config/wezterm/colors/tracing.toml and set
+#   config.color_scheme = "Tracing"
+
+[metadata]
+name = "Tracing"
+
+[colors]
+foreground = "#e8e8e8"
+background = "#000000"
+cursor_bg = "#e8e8e8"
+cursor_fg = "#000000"
+cursor_border = "#e8e8e8"
+selection_fg = "#e8e8e8"
+selection_bg = "#2e2e2e"
+scrollbar_thumb = "#2e2e2e"
+split = "#222222"
+visual_bell = "#171717"
+compose_cursor = "#d8b88b"
+ansi = ["#222222", "#e8acaa", "#a0cba5", "#c8bf8b", "#a2c0eb", "#c6b4e4", "#86cbd3", "#cacaca"]
+brights = ["#696969", "#f4cdca", "#c4e0c7", "#ded9b7", "#c6d9f6", "#ddd1f1", "#b6e1e6", "#e8e8e8"]
+
+[colors.tab_bar]
+background = "#000000"
+inactive_tab_edge = "#171717"
+
+[colors.tab_bar.active_tab]
+bg_color = "#e8e8e8"
+fg_color = "#000000"
+
+[colors.tab_bar.inactive_tab]
+bg_color = "#000000"
+fg_color = "#868686"
+
+[colors.tab_bar.inactive_tab_hover]
+bg_color = "#0e0e0e"
+fg_color = "#e8e8e8"
+
+[colors.tab_bar.new_tab]
+bg_color = "#000000"
+fg_color = "#868686"
+
+[colors.tab_bar.new_tab_hover]
+bg_color = "#0e0e0e"
+fg_color = "#e8e8e8"

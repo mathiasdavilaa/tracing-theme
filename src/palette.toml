@@ -1,0 +1,150 @@
+# Tracing — source of truth.
+#
+# Every color is defined in OKLCH and converted to sRGB by scripts/build.py.
+# Never edit palette.json or anything under ports/ by hand: edit this file
+# (or a template) and run `python3 scripts/build.py`.
+#
+# Tracing has ONE fixed palette. It is designed to sit next to any other color
+# (wallpapers, other apps, brand colors) without clashing:
+#
+#   1. The interface is monochrome: backgrounds, borders, cursor, selection
+#      and focus are all achromatic, so the chrome never introduces a hue.
+#   2. Color appears only where it carries meaning (syntax, diagnostics,
+#      diffs, terminal output).
+#   3. Those hues share one lightness and one moderate chroma and are spread
+#      around the whole color wheel, so no hue dominates and the palette as
+#      a whole has no color cast (checked by the build).
+
+[meta]
+name = "Tracing"
+slug = "tracing"
+version = "0.1.0"
+description = "An OLED-first dark theme with a monochrome interface and a balanced, fixed palette."
+license = "MIT"
+
+# ---------------------------------------------------------------------------
+# Neutrals: pure achromatic (chroma 0). Values are OKLCH lightness (0..1).
+#
+# The ladder goes UP from true black: the main background is #000000 (pixels
+# off on OLED) and elevation is expressed by getting lighter, never darker.
+# ---------------------------------------------------------------------------
+[neutrals]
+base     = 0.000  # main background, side panels, status bars — true black
+mantle   = 0.165  # floating surfaces: popups, menus, hover cards
+surface0 = 0.205  # current line, subtle fills, borders
+surface1 = 0.250  # inactive selection, input fields, ANSI black
+surface2 = 0.300  # selection, scrollbar thumbs
+overlay0 = 0.420  # line numbers, guides
+overlay1 = 0.520  # disabled text, placeholders
+overlay2 = 0.620  # comments, subtle text (AA on base)
+subtext0 = 0.740  # labels, secondary text, punctuation
+subtext1 = 0.840  # sub-headlines, ANSI white
+text     = 0.930  # body text, cursor, focus — deliberately not #fff (halation)
+
+# ---------------------------------------------------------------------------
+# Hues: same lightness and chroma for all, only the angle differs.
+# ---------------------------------------------------------------------------
+[hues]
+lightness = 0.800
+chroma = 0.070
+bright_lightness = 0.880  # ANSI bright variants
+bright_chroma = 0.045
+
+[hues.angles]  # OKLCH hue angle in degrees
+red     = 22
+orange  = 52
+amber   = 76
+yellow  = 100
+lime    = 126
+green   = 148
+teal    = 178
+cyan    = 205
+sky     = 232
+blue    = 258
+indigo  = 280
+violet  = 302
+magenta = 328
+pink    = 355
+
+# ---------------------------------------------------------------------------
+# Interface colors. Fixed and achromatic on purpose.
+# ---------------------------------------------------------------------------
+[ui]
+accent        = "text"      # cursor, focus, active tab, buttons, badges
+accent_bright = "subtext1"  # hover state of accent fills
+selection     = "surface2"  # text selection
+
+# ---------------------------------------------------------------------------
+# Terminal mapping (ANSI 0–15).
+# ---------------------------------------------------------------------------
+[ansi]
+black   = { normal = "surface1", bright = "overlay1" }
+red     = { normal = "red",      bright = "red_bright" }
+green   = { normal = "green",    bright = "green_bright" }
+yellow  = { normal = "yellow",   bright = "yellow_bright" }
+blue    = { normal = "blue",     bright = "blue_bright" }
+magenta = { normal = "violet",   bright = "violet_bright" }
+cyan    = { normal = "cyan",     bright = "cyan_bright" }
+white   = { normal = "subtext1", bright = "text" }
+
+# ---------------------------------------------------------------------------
+# Guarantees, checked on every build. The build fails if any is violated.
+# Contrast values are WCAG 2 ratios.
+# ---------------------------------------------------------------------------
+[checks]
+text_on_base       = 15.0  # body text
+text_on_mantle     = 12.0  # text inside popups
+text_on_selection  = 9.0   # selected text
+hue_on_base        = 9.0   # every hue as foreground on black
+hue_on_selection   = 6.0   # syntax stays readable inside a selection
+base_on_hue        = 9.0   # black text on a colored fill (badges, modes)
+comment_on_base    = 4.5   # overlay2 must stay readable
+max_color_cast     = 0.012 # |mean of all hues in OKLab a/b| — 0 = perfectly balanced
+max_ui_chroma      = 0.0   # accent/selection must be achromatic
+# The roles that appear next to each other on almost every line of code must
+# be told apart at a glance: minimum OKLab distance between any two of them.
+syntax_min_distance = 0.045
+syntax_core = ["keyword", "function", "type", "string", "number", "property", "parameter"]
+
+# ---------------------------------------------------------------------------
+# Semantic roles. Templates should prefer these over raw color names so every
+# port maps syntax and UI the same way.
+# ---------------------------------------------------------------------------
+[roles]
+# UI
+background   = "base"
+float        = "mantle"
+line         = "surface0"
+border       = "surface0"
+border_focus = "accent"
+cursor       = "accent"
+link         = "blue"
+# diagnostics
+error   = "red"
+warning = "amber"
+info    = "sky"
+hint    = "teal"
+success = "green"
+# diff
+added    = "green"
+modified = "amber"
+removed  = "red"
+# syntax
+keyword     = "violet"
+function    = "blue"
+type        = "yellow"
+string      = "green"
+number      = "orange"
+constant    = "orange"
+operator    = "sky"
+property    = "cyan"
+parameter   = "pink"
+builtin     = "red"
+macro       = "magenta"
+tag         = "red"
+attribute   = "amber"
+escape      = "teal"
+namespace   = "amber"
+comment     = "overlay2"
+punctuation = "subtext0"
+variable    = "text"

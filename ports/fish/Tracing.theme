@@ -1,0 +1,36 @@
+# Tracing v0.1.0 — generated, do not edit.
+# Install: copy to ~/.config/fish/themes/Tracing.theme and run
+#   fish_config theme save Tracing
+
+fish_color_normal e8e8e8
+fish_color_command a2c0eb
+fish_color_keyword c6b4e4
+fish_color_quote a0cba5
+fish_color_redirection 90c6e3
+fish_color_end 90c6e3
+fish_color_error e8acaa
+fish_color_param cacaca
+fish_color_option e3acc0
+fish_color_comment 868686 --italics
+fish_color_operator 8ccdbe
+fish_color_escape 8ccdbe
+fish_color_autosuggestion 696969
+fish_color_valid_path --underline
+fish_color_selection --background=2e2e2e
+fish_color_search_match --background=2e2e2e
+fish_color_history_current --bold
+fish_color_cancel e8acaa
+fish_color_cwd d8b88b
+fish_color_cwd_root e8acaa
+fish_color_user a0cba5
+fish_color_host a2c0eb
+fish_color_host_remote d8b88b
+fish_color_status e8acaa
+fish_pager_color_progress 868686
+fish_pager_color_prefix e8e8e8 --bold --underline
+fish_pager_color_completion ababab
+fish_pager_color_description 868686
+fish_pager_color_selected_background --background=222222
+fish_pager_color_selected_prefix e8e8e8 --bold --underline
+fish_pager_color_selected_completion e8e8e8
+fish_pager_color_selected_description ababab

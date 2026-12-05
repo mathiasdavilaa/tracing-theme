@@ -1,0 +1,8 @@
+# {{ meta.name }} v{{ meta.version }} — generated, do not edit.
+# Install: source this file from your shell rc (works in bash, zsh and fish 3.4+)
+export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \
+--color=bg:-1,bg+:{{ surface0 }},fg:{{ subtext0 }},fg+:{{ text }} \
+--color=hl:{{ text }}:bold:underline,hl+:{{ text }}:bold:underline,info:{{ overlay2 }},marker:{{ green }} \
+--color=prompt:{{ accent }},spinner:{{ accent }},pointer:{{ accent }},header:{{ overlay2 }} \
+--color=border:{{ surface1 }},separator:{{ surface0 }},scrollbar:{{ surface2 }},gutter:-1 \
+--color=label:{{ subtext0 }},query:{{ text }},selected-bg:{{ selection }}"

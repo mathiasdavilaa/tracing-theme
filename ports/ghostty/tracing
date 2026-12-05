@@ -1,0 +1,27 @@
+# Tracing v0.1.0 — generated, do not edit.
+# Install: copy to ~/.config/ghostty/themes/tracing and set `theme = tracing`
+palette = 0=#222222
+palette = 1=#e8acaa
+palette = 2=#a0cba5
+palette = 3=#c8bf8b
+palette = 4=#a2c0eb
+palette = 5=#c6b4e4
+palette = 6=#86cbd3
+palette = 7=#cacaca
+palette = 8=#696969
+palette = 9=#f4cdca
+palette = 10=#c4e0c7
+palette = 11=#ded9b7
+palette = 12=#c6d9f6
+palette = 13=#ddd1f1
+palette = 14=#b6e1e6
+palette = 15=#e8e8e8
+background = #000000
+foreground = #e8e8e8
+cursor-color = #e8e8e8
+cursor-text = #000000
+selection-background = #2e2e2e
+selection-foreground = #e8e8e8
+split-divider-color = #222222
+# OLED: transparency lets the wallpaper light up pixels behind the text.
+background-opacity = 1

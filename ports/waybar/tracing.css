@@ -1,0 +1,35 @@
+/* Tracing v0.1.0 — generated, do not edit.
+ * Install: @import "tracing.css"; at the top of ~/.config/waybar/style.css,
+ * then use the names, e.g. `background: @base; color: @text;`.
+ * Keep bars on @base so the panel stays off on OLED. */
+@define-color base #000000;
+@define-color mantle #0e0e0e;
+@define-color surface0 #171717;
+@define-color surface1 #222222;
+@define-color surface2 #2e2e2e;
+@define-color overlay0 #4d4d4d;
+@define-color overlay1 #696969;
+@define-color overlay2 #868686;
+@define-color subtext0 #ababab;
+@define-color subtext1 #cacaca;
+@define-color text #e8e8e8;
+@define-color red #e8acaa;
+@define-color orange #e3b295;
+@define-color amber #d8b88b;
+@define-color yellow #c8bf8b;
+@define-color lime #b2c695;
+@define-color green #a0cba5;
+@define-color teal #8ccdbe;
+@define-color cyan #86cbd3;
+@define-color sky #90c6e3;
+@define-color blue #a2c0eb;
+@define-color indigo #b4b9eb;
+@define-color violet #c6b4e4;
+@define-color magenta #d7aed5;
+@define-color pink #e3acc0;
+@define-color accent #e8e8e8;
+@define-color selection #2e2e2e;
+@define-color error #e8acaa;
+@define-color warning #d8b88b;
+@define-color info #90c6e3;
+@define-color success #a0cba5;

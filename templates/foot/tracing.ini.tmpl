@@ -1,0 +1,33 @@
+# {{ meta.name }} v{{ meta.version }} — generated, do not edit.
+# Install: add `include=~/.config/foot/tracing.ini` to foot.ini
+
+[colors]
+# OLED: transparency lets the wallpaper light up pixels behind the text.
+alpha=1.0
+foreground={{ text | nohash }}
+background={{ base | nohash }}
+selection-foreground={{ text | nohash }}
+selection-background={{ selection | nohash }}
+urls={{ role.link | nohash }}
+search-box-no-match={{ base | nohash }} {{ red | nohash }}
+search-box-match={{ text | nohash }} {{ surface1 | nohash }}
+jump-labels={{ base | nohash }} {{ amber | nohash }}
+regular0={{ ansi.0 | nohash }}
+regular1={{ ansi.1 | nohash }}
+regular2={{ ansi.2 | nohash }}
+regular3={{ ansi.3 | nohash }}
+regular4={{ ansi.4 | nohash }}
+regular5={{ ansi.5 | nohash }}
+regular6={{ ansi.6 | nohash }}
+regular7={{ ansi.7 | nohash }}
+bright0={{ ansi.8 | nohash }}
+bright1={{ ansi.9 | nohash }}
+bright2={{ ansi.10 | nohash }}
+bright3={{ ansi.11 | nohash }}
+bright4={{ ansi.12 | nohash }}
+bright5={{ ansi.13 | nohash }}
+bright6={{ ansi.14 | nohash }}
+bright7={{ ansi.15 | nohash }}
+
+[cursor]
+color={{ base | nohash }} {{ accent | nohash }}

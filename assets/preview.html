@@ -1,0 +1,226 @@
+<title>Tracing Theme</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+/* Layout: one column, palette ladder → accent picker → editor + terminal mocks. Deliberately dark-only: this page is the theme. */
+:root {
+  color-scheme: dark;
+  --base:#000000; --mantle:#0e0e0e; --surface0:#171717; --surface1:#222222; --surface2:#2e2e2e;
+  --overlay0:#4d4d4d; --overlay1:#696969; --overlay2:#868686; --subtext0:#ababab; --subtext1:#cacaca; --text:#e8e8e8;
+  --red:#e8acaa; --orange:#e3b295; --amber:#d8b88b; --yellow:#c8bf8b; --lime:#b2c695; --green:#a0cba5; --teal:#8ccdbe;
+  --cyan:#86cbd3; --sky:#90c6e3; --blue:#a2c0eb; --indigo:#b4b9eb; --violet:#c6b4e4; --magenta:#d7aed5; --pink:#e3acc0;
+  --accent: var(--text);
+  --selection: var(--surface2);
+  --outside: #3a6df0;
+  --sans: "IBM Plex Sans", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+body { background: var(--base); color: var(--text); font-family: var(--sans); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 980px; margin: 0 auto; padding-block: 56px 72px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 56px; }
+::selection { background: var(--selection); }
+
+header h1 { font-family: var(--mono); font-weight: 600; font-size: clamp(44px, 9vw, 76px); letter-spacing: -0.04em; margin: 0; line-height: 1; }
+header h1 span { color: var(--outside); transition: color .25s; }
+header p { margin: 14px 0 0; color: var(--subtext0); max-width: 60ch; text-wrap: pretty; }
+.label { font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--overlay2); margin: 0 0 14px; }
+h2 { font-size: 20px; font-weight: 600; margin: 0 0 6px; text-wrap: balance; }
+.lede { color: var(--subtext0); margin: 0 0 20px; max-width: 64ch; }
+
+/* neutral ladder */
+.ladder { display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); border: 1px solid var(--surface0); border-radius: 10px; overflow: hidden; }
+.step { aspect-ratio: 1 / 1.5; display: flex; flex-direction: column; justify-content: flex-end; padding: 8px; gap: 2px; min-width: 0; cursor: pointer; border: 0; text-align: left; font: inherit; }
+.step b { font-family: var(--mono); font-size: 11px; font-weight: 600; }
+.step i { font-family: var(--mono); font-size: 10px; font-style: normal; opacity: .75; }
+@media (max-width: 640px) { .ladder { grid-template-columns: repeat(4, minmax(0,1fr)); } .step { aspect-ratio: 1 / 1; } }
+
+/* accents */
+.accents { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px; }
+.chip { display: flex; align-items: center; gap: 10px; padding: 10px 12px; background: var(--base); border: 1px solid var(--surface0); border-radius: 8px;
+  color: var(--subtext1); font: inherit; cursor: pointer; text-align: left; transition: border-color .15s, background .15s; }
+.chip:hover { background: var(--surface0); }
+.chip:focus-visible, .sw:focus-visible, #pick:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.chip small i { font-style: normal; color: var(--overlay1); }
+
+/* backdrop picker */
+.picker { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 16px; }
+.sw { width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--surface2); cursor: pointer; padding: 0; }
+.sw[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--base), 0 0 0 4px var(--text); }
+#pick { width: 44px; height: 32px; border: 1px solid var(--surface2); border-radius: 8px; background: var(--base); padding: 2px; cursor: pointer; }
+.picker label { font-family: var(--mono); font-size: 12px; color: var(--subtext0); margin-left: 4px; }
+.desk { background: var(--outside); border-radius: 14px; padding: clamp(14px, 4vw, 40px); transition: background .3s; }
+.dot { width: 14px; height: 14px; border-radius: 50%; flex: none; }
+.chip span { display: grid; line-height: 1.25; }
+.chip small { font-family: var(--mono); font-size: 11px; color: var(--overlay2); }
+
+/* editor mock */
+.panes { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 16px; }
+@media (max-width: 820px) { .panes { grid-template-columns: minmax(0,1fr); } }
+.win { border: 1px solid var(--surface0); border-radius: 10px; overflow: hidden; background: var(--base); min-width: 0; }
+.bar { display: flex; align-items: stretch; border-bottom: 1px solid var(--surface0); font-family: var(--mono); font-size: 12px; }
+.tab { padding: 9px 14px; color: var(--overlay1); border-right: 1px solid var(--surface0); }
+.tab.on { color: var(--text); box-shadow: inset 0 2px 0 var(--accent); }
+pre { margin: 0; padding: 14px 0; font-family: var(--mono); font-size: 13px; line-height: 1.7; overflow-x: auto; }
+.ln { display: block; padding-right: 16px; white-space: pre; }
+.ln::before { content: attr(data-n); display: inline-block; width: 3.2em; padding-right: 1.2em; text-align: right; color: var(--overlay0); }
+.ln.cur { background: var(--surface0); }
+.ln.cur::before { color: var(--accent); }
+.kw{color:var(--violet)} .fn{color:var(--blue)} .ty{color:var(--yellow)} .st{color:var(--green)} .nu{color:var(--orange)}
+.op{color:var(--sky)} .pr{color:var(--cyan)} .pa{color:var(--pink);font-style:italic} .bi{color:var(--red)} .ma{color:var(--magenta)}
+.at{color:var(--amber)} .es{color:var(--teal)} .cm{color:var(--overlay2);font-style:italic} .pu{color:var(--subtext0)}
+.sel { background: var(--selection); }
+.caret { box-shadow: inset 2px 0 0 var(--accent); }
+.status { display: flex; justify-content: space-between; gap: 12px; padding: 6px 12px; border-top: 1px solid var(--surface0); font-family: var(--mono); font-size: 11px; color: var(--subtext0); }
+.mode { background: var(--accent); color: var(--base); padding: 0 8px; border-radius: 3px; font-weight: 600; }
+.diag { color: var(--amber); }
+
+/* terminal */
+.term pre { padding: 14px 16px; white-space: pre; }
+.a0{color:var(--surface1)} .a8{color:var(--overlay1)} .a7{color:var(--subtext1)}
+
+/* table */
+.rules { width: 100%; border-collapse: collapse; font-size: 14px; }
+.rules td, .rules th { padding: 9px 10px; border-bottom: 1px solid var(--surface0); text-align: left; }
+.rules th { font-weight: 500; color: var(--overlay2); font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
+.rules td:last-child { font-family: var(--mono); text-align: right; font-variant-numeric: tabular-nums; }
+.rules .ok { color: var(--green); }
+.scroll { overflow-x: auto; }
+
+.toast { position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: var(--mantle); border: 1px solid var(--surface2);
+  color: var(--text); font-family: var(--mono); font-size: 12px; padding: 8px 14px; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <p class="label">OLED-first color theme · v0.1.0</p>
+    <h1>tracing<span>.</span></h1>
+    <p>One fixed palette made to sit next to any color. True black background, a monochrome interface, and color only where it means something.</p>
+  </header>
+
+  <section>
+    <p class="label">Neutrals · chroma 0</p>
+    <h2>Lit from below</h2>
+    <p class="lede">The background is <code>#000000</code>, so OLED pixels are off. Each step up is a raised layer. Nothing is darker than the background. Click a swatch to copy its hex.</p>
+    <div class="ladder" id="ladder"></div>
+  </section>
+
+  <section>
+    <p class="label">Hues · OKLCH L 0.80 · C 0.07</p>
+    <h2>Balanced around the wheel</h2>
+    <p class="lede">Fourteen hues with one lightness and one chroma, spread around the color wheel. None is louder than the others and their average is neutral, so the palette leans toward no color. They are used only for syntax, diagnostics, diffs and terminal output. Click one to copy its hex.</p>
+    <div class="accents" id="accents"></div>
+  </section>
+
+  <section>
+    <p class="label">Preview</p>
+    <h2>Put it next to anything</h2>
+    <p class="lede">Change the backdrop to any color, like a wallpaper or the app beside your editor. The interface has no hue of its own, so nothing fights it.</p>
+    <div class="picker" id="picker" role="group" aria-label="Backdrop color"><input type="color" id="pick" value="#3a6df0" aria-label="Custom backdrop color"><label for="pick" id="pickhex">#3a6df0</label></div>
+    <div class="desk">
+    <div class="panes">
+      <div class="win">
+        <div class="bar"><span class="tab on">palette.rs</span><span class="tab">build.py</span></div>
+<pre><span class="ln" data-n="1"><span class="cm">// Every hue shares one lightness.</span></span><span class="ln" data-n="2"><span class="at">#[derive(Clone, Copy)]</span></span><span class="ln" data-n="3"><span class="kw">pub struct</span> <span class="ty">Oklch</span> <span class="pu">{</span> <span class="pr">l</span><span class="pu">:</span> <span class="ty">f32</span><span class="pu">,</span> <span class="pr">c</span><span class="pu">:</span> <span class="ty">f32</span><span class="pu">,</span> <span class="pr">h</span><span class="pu">:</span> <span class="ty">f32</span> <span class="pu">}</span></span><span class="ln" data-n="4"> </span><span class="ln" data-n="5"><span class="kw">const</span> <span class="nu">ACCENT_L</span><span class="pu">:</span> <span class="ty">f32</span> <span class="op">=</span> <span class="nu">0.80</span><span class="pu">;</span></span><span class="ln" data-n="6"> </span><span class="ln" data-n="7"><span class="kw">impl</span> <span class="ty">Oklch</span> <span class="pu">{</span></span><span class="ln cur" data-n="8">    <span class="kw">pub fn</span> <span class="fn">accent</span><span class="pu">(</span><span class="pa">hue</span><span class="pu">:</span> <span class="ty">f32</span><span class="pu">)</span> <span class="op">-&gt;</span> <span class="bi">Self</span> <span class="pu">{</span></span><span class="ln" data-n="9">        <span class="bi">Self</span> <span class="pu">{</span> <span class="pr">l</span><span class="pu">:</span> <span class="nu">ACCENT_L</span><span class="pu">,</span> <span class="pr">c</span><span class="pu">:</span> <span class="nu">0.07</span><span class="pu">,</span> <span class="pr">h</span><span class="pu">:</span> <span class="pa">hue</span> <span class="pu">}</span></span><span class="ln" data-n="10">    <span class="pu">}</span></span><span class="ln" data-n="11"> </span><span class="ln" data-n="12">    <span class="kw">pub fn</span> <span class="fn">label</span><span class="pu">(&amp;</span><span class="bi">self</span><span class="pu">)</span> <span class="op">-&gt;</span> <span class="ty">String</span> <span class="pu">{</span></span><span class="ln" data-n="13">        <span class="ma">format!</span><span class="pu">(</span><span class="st">"<span class="sel">oklch({} {} {})</span><span class="es">\n</span>"</span><span class="pu">,</span> <span class="bi">self</span><span class="op">.</span><span class="pr">l</span><span class="pu">,</span> <span class="bi">self</span><span class="op">.</span><span class="pr">c</span><span class="pu">,</span> <span class="bi">self</span><span class="op">.</span><span class="pr">h</span><span class="pu">)</span></span><span class="ln" data-n="14">    <span class="pu">}</span></span><span class="ln" data-n="15"><span class="pu">}</span></span></pre>
+        <div class="status"><span><span class="mode">NOR</span>&nbsp; palette.rs</span><span><span class="diag">▲ 1</span> &nbsp;8:22</span></div>
+      </div>
+
+      <div class="win term">
+        <div class="bar"><span class="tab on">~/tracing</span></div>
+<pre><span class="a7">~/tracing</span> <span style="color:var(--violet)">main</span> <span style="color:var(--accent)">❯</span> python3 scripts/build.py --check
+<span style="color:var(--green)">ok:</span> 21 files up to date
+<span class="a7">~/tracing</span> <span style="color:var(--violet)">main</span> <span style="color:var(--accent)">❯</span> git status -s
+ <span style="color:var(--red)">M</span> src/palette.toml
+<span style="color:var(--green)">A</span>  templates/foot/tracing.ini.tmpl
+<span style="color:var(--cyan)">??</span> dist/
+<span class="a7">~/tracing</span> <span style="color:var(--violet)">main</span> <span style="color:var(--accent)">❯</span> ls ports
+<span style="color:var(--blue)">base16</span>  <span style="color:var(--blue)">fish</span>  <span style="color:var(--blue)">kde</span>  <span style="color:var(--blue)">kitty</span>  <span style="color:var(--blue)">neovim</span>
+<span style="color:var(--blue)">starship</span>  <span style="color:var(--blue)">tokens</span>  <span style="color:var(--blue)">vscode</span>  <span style="color:var(--blue)">waybar</span>  <span style="color:var(--blue)">zed</span>
+<span class="a7">~/tracing</span> <span style="color:var(--violet)">main</span> <span style="color:var(--accent)">❯</span> <span class="a8">git push</span><span class="caret"> </span>
+</pre>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="label">Guarantees</p>
+    <h2>Checked on every build</h2>
+    <p class="lede">The build fails if any of these drops below its minimum. Hue rows show the worst case across all 14 hues.</p>
+    <div class="scroll">
+      <table class="rules">
+        <thead><tr><th>Pair</th><th>Minimum</th><th>Measured</th></tr></thead>
+        <tbody id="rules"></tbody>
+      </table>
+    </div>
+  </section>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+const neutrals = [["base","#000000"],["mantle","#0e0e0e"],["surface0","#171717"],["surface1","#222222"],["surface2","#2e2e2e"],["overlay0","#4d4d4d"],["overlay1","#696969"],["overlay2","#868686"],["subtext0","#ababab"],["subtext1","#cacaca"],["text","#e8e8e8"]];
+const accents = [["red","#e8acaa"],["orange","#e3b295"],["amber","#d8b88b"],["yellow","#c8bf8b"],["lime","#b2c695"],["green","#a0cba5"],["teal","#8ccdbe"],["cyan","#86cbd3"],["sky","#90c6e3"],["blue","#a2c0eb"],["indigo","#b4b9eb"],["violet","#c6b4e4"],["magenta","#d7aed5"],["pink","#e3acc0"]];
+
+const toast = document.getElementById("toast"); let tt;
+function copy(hex) {
+  const done = () => { toast.textContent = "Copied " + hex; toast.hidden = false; clearTimeout(tt); tt = setTimeout(() => toast.hidden = true, 1400); };
+  try { navigator.clipboard.writeText(hex).then(done, done); } catch (e) { done(); }
+}
+
+const ladder = document.getElementById("ladder");
+neutrals.forEach(([n, h], i) => {
+  const b = document.createElement("button");
+  b.className = "step"; b.style.background = h; b.style.color = i < 7 ? "#e8e8e8" : "#000000";
+  b.innerHTML = `<b>${n}</b><i>${h}</i>`; b.title = "Copy " + h; b.onclick = () => copy(h);
+  ladder.appendChild(b);
+});
+
+const uses = {red:"errors, builtins",orange:"numbers",amber:"warnings",yellow:"types",lime:"",green:"strings, added",teal:"escapes, hints",cyan:"properties",sky:"operators",blue:"functions",indigo:"",violet:"keywords",magenta:"macros",pink:"parameters"};
+const wrap = document.getElementById("accents");
+accents.forEach(([n, h]) => {
+  const b = document.createElement("button");
+  b.className = "chip"; b.title = "Copy " + h;
+  b.innerHTML = `<i class="dot" style="background:${h}"></i><span>${n}<small>${h}${uses[n] ? ` <i>· ${uses[n]}</i>` : ""}</small></span>`;
+  b.onclick = () => copy(h);
+  wrap.appendChild(b);
+});
+
+// backdrop picker
+const presets = ["#3a6df0", "#ff4d3d", "#ffcc00", "#22b85a", "#a347ff", "#ff7ab8", "#f4efe4", "#7a5230", "#ffffff", "#000000"];
+const picker = document.getElementById("picker"), pick = document.getElementById("pick"), pickhex = document.getElementById("pickhex");
+function setOutside(hex) {
+  document.documentElement.style.setProperty("--outside", hex);
+  pick.value = hex; pickhex.textContent = hex;
+  picker.querySelectorAll(".sw").forEach(s => s.setAttribute("aria-pressed", String(s.dataset.hex === hex)));
+}
+presets.forEach(h => {
+  const s = document.createElement("button");
+  s.className = "sw"; s.dataset.hex = h; s.style.background = h; s.setAttribute("aria-label", "Backdrop " + h);
+  s.onclick = () => setOutside(h);
+  picker.insertBefore(s, pick);
+});
+pick.addEventListener("input", e => setOutside(e.target.value));
+setOutside(presets[0]);
+
+// contrast table, computed live from the palette
+const lum = h => { const c = [1,3,5].map(i => parseInt(h.slice(i, i+2), 16) / 255).map(v => v <= 0.04045 ? v/12.92 : ((v+0.055)/1.055) ** 2.4); return 0.2126*c[0] + 0.7152*c[1] + 0.0722*c[2]; };
+const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + .05) / (y + .05); };
+const over = (fg, bg, a) => "#" + [1,3,5].map(i => Math.round(parseInt(fg.slice(i,i+2),16)*a + parseInt(bg.slice(i,i+2),16)*(1-a)).toString(16).padStart(2,"0")).join("");
+const N = Object.fromEntries(neutrals); const min = f => Math.min(...accents.map(([, h]) => f(h)));
+const rows = [
+  ["text on base", 15, ratio(N.text, N.base)],
+  ["text on mantle (popups)", 12, ratio(N.text, N.mantle)],
+  ["text on selection", 9, ratio(N.text, N.surface2)],
+  ["every hue on base", 9, min(h => ratio(h, N.base))],
+  ["every hue on selection", 6, min(h => ratio(h, N.surface2))],
+  ["base on every hue", 9, min(h => ratio(N.base, h))],
+  ["comments (overlay2) on base", 4.5, ratio(N.overlay2, N.base)],
+];
+const extra = `<tr><td>core syntax colors apart (OKLab)</td><td>≥ 0.045</td><td class="ok">0.052</td></tr>`;
+document.getElementById("rules").innerHTML = rows.map(([p, m, r]) =>
+  `<tr><td>${p}</td><td>≥ ${m} : 1</td><td class="ok">${r.toFixed(2)} : 1</td></tr>`).join("") + extra +
+  `<tr><td>color cast (mean of hues, OKLab)</td><td>≤ 0.012</td><td class="ok">0.0007</td></tr>` +
+  `<tr><td>interface chroma (cursor, focus, selection)</td><td>= 0</td><td class="ok">0</td></tr>`;
+</script>

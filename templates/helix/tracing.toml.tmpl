@@ -1,0 +1,137 @@
+# {{ meta.name }} v{{ meta.version }} — generated, do not edit.
+# Install: copy to ~/.config/helix/themes/tracing.toml and set `theme = "tracing"`
+
+# ---- syntax ----
+"attribute" = "attribute"
+"comment" = { fg = "comment", modifiers = ["italic"] }
+"constant" = "constant"
+"constant.builtin" = "builtin"
+"constant.character.escape" = "escape"
+"constant.numeric" = "number"
+"constructor" = "type"
+"function" = "function"
+"function.builtin" = "builtin"
+"function.macro" = "macro"
+"keyword" = "keyword"
+"keyword.control" = "keyword"
+"keyword.directive" = "macro"
+"keyword.storage" = "keyword"
+"label" = "namespace"
+"namespace" = "namespace"
+"operator" = "operator"
+"punctuation" = "punctuation"
+"punctuation.special" = "operator"
+"special" = "escape"
+"string" = "string"
+"string.regexp" = "escape"
+"string.special" = "escape"
+"tag" = "tag"
+"type" = "type"
+"type.builtin" = "type"
+"type.enum.variant" = "constant"
+"variable" = "text"
+"variable.builtin" = "builtin"
+"variable.other.member" = "property"
+"variable.parameter" = { fg = "parameter", modifiers = ["italic"] }
+
+"markup.heading" = { fg = "accent", modifiers = ["bold"] }
+"markup.list" = "punctuation"
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link.url" = { fg = "link", underline = { style = "line" } }
+"markup.link.text" = "accent"
+"markup.quote" = "subtext0"
+"markup.raw" = "string"
+
+"diff.plus" = "added"
+"diff.minus" = "removed"
+"diff.delta" = "modified"
+
+# ---- interface ----
+"ui.background" = { bg = "base" }
+"ui.text" = "text"
+"ui.text.focus" = { fg = "text", bg = "surface0", modifiers = ["bold"] }
+"ui.text.inactive" = "overlay1"
+"ui.linenr" = "overlay0"
+"ui.linenr.selected" = "accent"
+"ui.cursorline.primary" = { bg = "surface0" }
+"ui.cursor" = { fg = "base", bg = "subtext1" }
+"ui.cursor.primary" = { fg = "base", bg = "accent" }
+"ui.cursor.match" = { fg = "accent", modifiers = ["bold", "underlined"] }
+"ui.selection" = { bg = "surface1" }
+"ui.selection.primary" = { bg = "selection" }
+"ui.statusline" = { fg = "subtext0", bg = "base" }
+"ui.statusline.inactive" = { fg = "overlay1", bg = "base" }
+"ui.statusline.normal" = { fg = "base", bg = "accent", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "base", bg = "green", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "base", bg = "violet", modifiers = ["bold"] }
+"ui.popup" = { fg = "text", bg = "mantle" }
+"ui.window" = "surface1"
+"ui.help" = { fg = "text", bg = "mantle" }
+"ui.menu" = { fg = "subtext0", bg = "mantle" }
+"ui.menu.selected" = { fg = "text", bg = "surface1", modifiers = ["bold"] }
+"ui.menu.scroll" = { fg = "surface2", bg = "mantle" }
+"ui.bufferline" = { fg = "overlay2", bg = "base" }
+"ui.bufferline.active" = { fg = "text", bg = "base", underline = { color = "accent", style = "line" } }
+"ui.virtual.whitespace" = "surface2"
+"ui.virtual.indent-guide" = "surface1"
+"ui.virtual.ruler" = { bg = "surface0" }
+"ui.virtual.inlay-hint" = { fg = "overlay1", modifiers = ["italic"] }
+"ui.virtual.jump-label" = { fg = "amber", modifiers = ["bold"] }
+"ui.gutter" = { bg = "base" }
+"ui.highlight" = { bg = "surface0" }
+
+"warning" = "warning"
+"error" = "error"
+"info" = "info"
+"hint" = "hint"
+"diagnostic.error" = { underline = { color = "error", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "warning", style = "curl" } }
+"diagnostic.info" = { underline = { color = "info", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "hint", style = "curl" } }
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+
+[palette]
+base = "{{ base }}"
+mantle = "{{ mantle }}"
+surface0 = "{{ surface0 }}"
+surface1 = "{{ surface1 }}"
+surface2 = "{{ surface2 }}"
+overlay0 = "{{ overlay0 }}"
+overlay1 = "{{ overlay1 }}"
+overlay2 = "{{ overlay2 }}"
+subtext0 = "{{ subtext0 }}"
+subtext1 = "{{ subtext1 }}"
+text = "{{ text }}"
+accent = "{{ accent }}"
+selection = "{{ selection }}"
+red = "{{ red }}"
+green = "{{ green }}"
+amber = "{{ amber }}"
+violet = "{{ violet }}"
+link = "{{ role.link }}"
+error = "{{ role.error }}"
+warning = "{{ role.warning }}"
+info = "{{ role.info }}"
+hint = "{{ role.hint }}"
+added = "{{ role.added }}"
+modified = "{{ role.modified }}"
+removed = "{{ role.removed }}"
+keyword = "{{ role.keyword }}"
+function = "{{ role.function }}"
+type = "{{ role.type }}"
+string = "{{ role.string }}"
+number = "{{ role.number }}"
+constant = "{{ role.constant }}"
+operator = "{{ role.operator }}"
+property = "{{ role.property }}"
+parameter = "{{ role.parameter }}"
+builtin = "{{ role.builtin }}"
+macro = "{{ role.macro }}"
+tag = "{{ role.tag }}"
+attribute = "{{ role.attribute }}"
+escape = "{{ role.escape }}"
+namespace = "{{ role.namespace }}"
+comment = "{{ role.comment }}"
+punctuation = "{{ role.punctuation }}"
