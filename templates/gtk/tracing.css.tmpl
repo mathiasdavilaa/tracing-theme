@@ -1,0 +1,47 @@
+/* {{ meta.name }} v{{ meta.version }} — generated, do not edit.
+ * Install: copy to ~/.config/gtk-3.0/tracing.css and ~/.config/gtk-4.0/tracing.css
+ * and add to the gtk.css next to each one:
+ *   @import "tracing.css";
+ * Recolors Adwaita (GTK 3) and libadwaita (GTK 4) through their named colors.
+ * Use it with a dark color scheme (gsettings set org.gnome.desktop.interface color-scheme prefer-dark).
+ */
+
+/* libadwaita (GTK 4) */
+@define-color accent_color {{ accent }};
+@define-color accent_bg_color {{ accent }};
+@define-color accent_fg_color {{ base }};
+@define-color window_bg_color {{ base }};
+@define-color window_fg_color {{ text }};
+@define-color view_bg_color {{ base }};
+@define-color view_fg_color {{ text }};
+@define-color headerbar_bg_color {{ base }};
+@define-color headerbar_fg_color {{ text }};
+@define-color headerbar_backdrop_color {{ base }};
+@define-color headerbar_border_color {{ role.border }};
+@define-color sidebar_bg_color {{ base }};
+@define-color sidebar_fg_color {{ text }};
+@define-color card_bg_color {{ mantle }};
+@define-color card_fg_color {{ text }};
+@define-color dialog_bg_color {{ mantle }};
+@define-color dialog_fg_color {{ text }};
+@define-color popover_bg_color {{ mantle }};
+@define-color popover_fg_color {{ text }};
+@define-color thumbnail_bg_color {{ mantle }};
+@define-color destructive_color {{ role.error }};
+@define-color destructive_bg_color {{ role.error }};
+@define-color destructive_fg_color {{ base }};
+@define-color success_color {{ role.success }};
+@define-color warning_color {{ role.warning }};
+@define-color error_color {{ role.error }};
+
+/* Adwaita (GTK 3) */
+@define-color theme_bg_color {{ base }};
+@define-color theme_fg_color {{ text }};
+@define-color theme_base_color {{ base }};
+@define-color theme_text_color {{ text }};
+@define-color theme_selected_bg_color {{ selection }};
+@define-color theme_selected_fg_color {{ text }};
+@define-color insensitive_bg_color {{ surface0 }};
+@define-color insensitive_fg_color {{ overlay1 }};
+@define-color borders {{ role.border }};
+@define-color unfocused_borders {{ role.border }};

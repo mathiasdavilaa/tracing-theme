@@ -1,0 +1,34 @@
+// Tracing v0.1.0 — generated, do not edit.
+// Install: copy to ~/.config/niri/tracing.kdl and add, at the end of config.kdl:
+//   include "tracing.kdl"
+// Only colors are set here; niri merges them with the rest of your layout.
+
+layout {
+    background-color "#000000"
+
+    focus-ring {
+        active-color "#e8e8e8"
+        inactive-color "#2e2e2e"
+        urgent-color "#e8acaa"
+    }
+
+    border {
+        active-color "#e8e8e8"
+        inactive-color "#2e2e2e"
+        urgent-color "#e8acaa"
+    }
+
+    tab-indicator {
+        active-color "#e8e8e8"
+        inactive-color "#2e2e2e"
+        urgent-color "#e8acaa"
+    }
+
+    insert-hint {
+        color "#e8e8e880"
+    }
+}
+
+overview {
+    backdrop-color "#0e0e0e"
+}

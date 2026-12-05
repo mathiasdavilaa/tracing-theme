@@ -1,0 +1,60 @@
+/**
+ * @name Tracing
+ * @description Tracing colors for refact0r's system24 and midnight Discord themes.
+ * @version 0.1.0
+ * @website https://github.com/mathiasdavilaa/tracing-theme
+ */
+
+/* Generated, do not edit.
+ * Install: copy to the Vesktop/Vencord themes folder (~/.config/vesktop/themes/)
+ * and enable it AFTER system24 or midnight, so these colors win.
+ */
+
+body {
+    --text-0: #000000;
+    --text-1: #e8e8e8;
+    --text-2: #e8e8e8;
+    --text-3: #cacaca;
+    --text-4: #868686;
+    --text-5: #696969;
+
+    --bg-1: #2e2e2e;
+    --bg-2: #222222;
+    --bg-3: #0e0e0e;
+    --bg-4: #000000;
+    --hover: #2e2e2e99;
+    --active: #171717;
+
+    --accent-1: #e8e8e8;
+    --accent-2: #cacaca;
+    --accent-3: #e8e8e8;
+    --accent-4: #cacaca;
+    --accent-5: #ababab;
+    --accent-new: #e8acaa;
+
+    --red-1: #f4cdca;
+    --red-2: #e8acaa;
+    --red-3: #e8acaa;
+    --red-4: #e8acaa;
+    --red-5: #e8acaa;
+    --green-1: #c4e0c7;
+    --green-2: #a0cba5;
+    --green-3: #a0cba5;
+    --green-4: #a0cba5;
+    --green-5: #a0cba5;
+    --blue-1: #c6d9f6;
+    --blue-2: #a2c0eb;
+    --blue-3: #a2c0eb;
+    --blue-4: #a2c0eb;
+    --blue-5: #a2c0eb;
+    --yellow-1: #ded9b7;
+    --yellow-2: #c8bf8b;
+    --yellow-3: #c8bf8b;
+    --yellow-4: #c8bf8b;
+    --yellow-5: #c8bf8b;
+    --purple-1: #ddd1f1;
+    --purple-2: #c6b4e4;
+    --purple-3: #c6b4e4;
+    --purple-4: #c6b4e4;
+    --purple-5: #c6b4e4;
+}

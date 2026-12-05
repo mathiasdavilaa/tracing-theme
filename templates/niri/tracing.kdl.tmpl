@@ -1,0 +1,34 @@
+// {{ meta.name }} v{{ meta.version }} — generated, do not edit.
+// Install: copy to ~/.config/niri/tracing.kdl and add, at the end of config.kdl:
+//   include "tracing.kdl"
+// Only colors are set here; niri merges them with the rest of your layout.
+
+layout {
+    background-color "{{ base }}"
+
+    focus-ring {
+        active-color "{{ role.border_focus }}"
+        inactive-color "{{ surface2 }}"
+        urgent-color "{{ role.error }}"
+    }
+
+    border {
+        active-color "{{ role.border_focus }}"
+        inactive-color "{{ surface2 }}"
+        urgent-color "{{ role.error }}"
+    }
+
+    tab-indicator {
+        active-color "{{ accent }}"
+        inactive-color "{{ surface2 }}"
+        urgent-color "{{ role.error }}"
+    }
+
+    insert-hint {
+        color "{{ accent | alpha(0.5) }}"
+    }
+}
+
+overview {
+    backdrop-color "{{ mantle }}"
+}

@@ -1,0 +1,47 @@
+/* Tracing v0.1.0 — generated, do not edit.
+ * Install: copy to ~/.config/gtk-3.0/tracing.css and ~/.config/gtk-4.0/tracing.css
+ * and add to the gtk.css next to each one:
+ *   @import "tracing.css";
+ * Recolors Adwaita (GTK 3) and libadwaita (GTK 4) through their named colors.
+ * Use it with a dark color scheme (gsettings set org.gnome.desktop.interface color-scheme prefer-dark).
+ */
+
+/* libadwaita (GTK 4) */
+@define-color accent_color #e8e8e8;
+@define-color accent_bg_color #e8e8e8;
+@define-color accent_fg_color #000000;
+@define-color window_bg_color #000000;
+@define-color window_fg_color #e8e8e8;
+@define-color view_bg_color #000000;
+@define-color view_fg_color #e8e8e8;
+@define-color headerbar_bg_color #000000;
+@define-color headerbar_fg_color #e8e8e8;
+@define-color headerbar_backdrop_color #000000;
+@define-color headerbar_border_color #171717;
+@define-color sidebar_bg_color #000000;
+@define-color sidebar_fg_color #e8e8e8;
+@define-color card_bg_color #0e0e0e;
+@define-color card_fg_color #e8e8e8;
+@define-color dialog_bg_color #0e0e0e;
+@define-color dialog_fg_color #e8e8e8;
+@define-color popover_bg_color #0e0e0e;
+@define-color popover_fg_color #e8e8e8;
+@define-color thumbnail_bg_color #0e0e0e;
+@define-color destructive_color #e8acaa;
+@define-color destructive_bg_color #e8acaa;
+@define-color destructive_fg_color #000000;
+@define-color success_color #a0cba5;
+@define-color warning_color #d8b88b;
+@define-color error_color #e8acaa;
+
+/* Adwaita (GTK 3) */
+@define-color theme_bg_color #000000;
+@define-color theme_fg_color #e8e8e8;
+@define-color theme_base_color #000000;
+@define-color theme_text_color #e8e8e8;
+@define-color theme_selected_bg_color #2e2e2e;
+@define-color theme_selected_fg_color #e8e8e8;
+@define-color insensitive_bg_color #171717;
+@define-color insensitive_fg_color #696969;
+@define-color borders #171717;
+@define-color unfocused_borders #171717;

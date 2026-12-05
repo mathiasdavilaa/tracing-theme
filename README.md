@@ -85,13 +85,17 @@ properties are in [`ports/css/tracing.css`](ports/css/tracing.css).
 | fish | [`ports/fish/Tracing.theme`](ports/fish) | Copy to `~/.config/fish/themes/`, run `fish_config theme save Tracing` |
 | foot | [`ports/foot/tracing.ini`](ports/foot) | `include=path/to/tracing.ini` |
 | fzf | [`ports/fzf/tracing.sh`](ports/fzf) | `source` it from your shell rc |
+| fuzzel | [`ports/fuzzel/tracing.ini`](ports/fuzzel) | `include=path/to/tracing.ini` under `[main]` |
 | Ghostty | [`ports/ghostty/tracing`](ports/ghostty) | Copy to `~/.config/ghostty/themes/`, set `theme = tracing` |
+| GTK 3 / 4 | [`ports/gtk/tracing.css`](ports/gtk) | Copy next to `gtk.css` in `gtk-3.0/` and `gtk-4.0/`, add `@import "tracing.css";` |
 | Helix | [`ports/helix/tracing.toml`](ports/helix) | Copy to `~/.config/helix/themes/`, set `theme = "tracing"` |
 | KDE / Qt | [`ports/kde/Tracing.colors`](ports/kde) | Copy to `~/.local/share/color-schemes/`, run `plasma-apply-colorscheme Tracing` |
 | kitty | [`ports/kitty/Tracing.conf`](ports/kitty) | Copy to `~/.config/kitty/themes/`, run `kitten themes Tracing` |
 | Neovim | [`ports/neovim`](ports/neovim) | Add the folder to your runtimepath, run `:colorscheme tracing` |
+| niri | [`ports/niri/tracing.kdl`](ports/niri) | Copy to `~/.config/niri/`, add `include "tracing.kdl"` at the end of `config.kdl` |
 | Starship | [`ports/starship/tracing.toml`](ports/starship) | Paste the table into `starship.toml`, set `palette = "tracing"` |
 | tmux | [`ports/tmux/tracing.conf`](ports/tmux) | `source-file path/to/tracing.conf` |
+| Vesktop / Vencord | [`ports/vesktop/tracing.theme.css`](ports/vesktop) | Copy to the themes folder, enable it after system24 or midnight |
 | VS Code | [`ports/vscode`](ports/vscode) | Copy the folder to `~/.vscode/extensions/tracing`, pick "Tracing" |
 | Waybar | [`ports/waybar/tracing.css`](ports/waybar) | `@import "tracing.css";` in `style.css`, use `@base`, `@text`, … |
 | WezTerm | [`ports/wezterm/tracing.toml`](ports/wezterm) | Copy to `~/.config/wezterm/colors/`, set `color_scheme = "Tracing"` |
